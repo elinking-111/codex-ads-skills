@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ads Client Onboarding"
+  short_description: "Paid ads client onboarding SOP"
+  default_prompt: "Create an onboarding checklist for a paid ads client."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ads Tracking"
+  short_description: "Paid ads tracking and attribution QA"
+  default_prompt: "Audit or design a paid ads tracking stack."

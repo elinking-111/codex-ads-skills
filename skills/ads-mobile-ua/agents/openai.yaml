@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ads Mobile UA"
+  short_description: "Mobile app user acquisition planning"
+  default_prompt: "Analyze mobile app user acquisition campaigns."

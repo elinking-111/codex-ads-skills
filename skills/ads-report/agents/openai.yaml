@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ads Report"
+  short_description: "Client-ready paid ads reporting"
+  default_prompt: "Generate a client-ready paid ads report from platform data."

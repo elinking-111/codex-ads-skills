@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ads API Connectors"
+  short_description: "Ad platform API connector planning"
+  default_prompt: "Plan or debug paid ads API data connectors."

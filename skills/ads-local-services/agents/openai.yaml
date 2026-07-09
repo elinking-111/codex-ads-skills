@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ads Local Services"
+  short_description: "Local service lead-gen ads strategy"
+  default_prompt: "Plan or audit local services paid ads."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ads Policy Compliance"
+  short_description: "Ad policy and regulated category review"
+  default_prompt: "Review ad campaigns for platform policy and compliance risks."

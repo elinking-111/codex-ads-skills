@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ads Feed Shopping"
+  short_description: "Shopping feed and catalog diagnostics"
+  default_prompt: "Audit a shopping feed or catalog for paid ads performance."
