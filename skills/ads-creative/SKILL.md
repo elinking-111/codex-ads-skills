@@ -4,7 +4,7 @@ description: "Cross-platform creative quality audit covering ad copy, video, ima
 user-invokable: false
 ---
 
-<!-- Updated: 2026-04-13 | v1.5 -->
+<!-- Updated: 2026-07-16 | v1.6 -->
 
 # Cross-Platform Creative Quality Audit
 
@@ -15,10 +15,65 @@ user-invokable: false
 3. Read `ads/references/benchmarks.md` for CTR/engagement benchmarks
 4. Read `ads/references/scoring-system.md` for weighted scoring algorithm
 5. **Validate**: confirm at least one platform has creative data (assets or performance metrics) before proceeding
-6. Evaluate creative quality per platform
-7. Assess cross-platform creative consistency
-8. **Validate**: verify fatigue signals reference actual performance trends, not assumptions
-9. Generate production priority recommendations
+6. Normalize creative-level data before judging:
+   - creative/ad id, platform, campaign, ad set/ad group, status, launch date, spend, impressions, clicks, CTR, CPC, CPM, conversions, CPA/CAC, ROAS, thumbstop/hook rate, watch time, hold rate, saves, comments, shares where available.
+   - asset fields: format, aspect ratio, duration, landing page, product/service, creator/persona, offer, CTA, claim, hook, visual style, proof type, funnel stage.
+7. Evaluate creative quality per platform
+8. Assess cross-platform creative consistency
+9. Build a creative taxonomy and winner/loser map
+10. **Validate**: verify fatigue signals reference actual performance trends, not assumptions
+11. Generate production priority recommendations and next creative briefs
+
+## Creative Intelligence Taxonomy
+
+Use this taxonomy whenever enough ad-level or creative-level data exists. If the
+raw exports do not include these fields, infer cautiously from creative text,
+thumbnails, videos, screenshots, or user-provided descriptions and mark inferred
+fields explicitly.
+
+| Dimension | Examples | Why It Matters |
+|-----------|----------|----------------|
+| Hook type | problem, transformation, demo, social proof, contrarian, offer-led, curiosity | Explains first-touch attention, especially video thumbstop rate |
+| Angle | price, speed, ease, trust, quality, novelty, status, risk reduction, ROI | Connects message strategy to CPA/ROAS |
+| Format | static, UGC video, founder video, product demo, carousel, testimonial, before-after, comparison, document | Reveals missing test formats and platform fit |
+| Visual style | studio, native UGC, screen recording, lifestyle, annotated UI, creator talking head, meme, editorial | Separates concept diversity from cosmetic variation |
+| Proof type | review, rating, case study, benchmark, credential, press, demo, guarantee | Helps judge trust and compliance risk |
+| Offer | free trial, demo, discount, bundle, webinar, consultation, lead magnet, app install | Explains CVR and lead quality changes |
+| CTA | buy now, learn more, book demo, start trial, install, get quote, download | Detects CTA-message mismatch |
+| Funnel stage | prospecting, retargeting, brand defense, competitor conquest, retention, upsell | Prevents comparing cold and warm creative unfairly |
+| Product/use case | SKU, category, feature, job-to-be-done, persona, vertical | Shows which products/use cases deserve more budget or assets |
+
+### Winner / Loser Creative Map
+
+For each creative cluster, classify:
+
+- **Winner**: above-account median CTR/CVR/ROAS or below target CPA with enough spend/conversions.
+- **Efficient but limited**: strong CPA/ROAS but low spend, weak delivery, or narrow audience.
+- **Attention winner, conversion loser**: high CTR/thumbstop but weak CVR/CPA; check landing page, offer, lead quality, or mismatch.
+- **Conversion winner, attention loser**: low CTR but strong CVR/ROAS; consider stronger hook or broader variants.
+- **Fatiguing winner**: historically strong but declining CTR, rising CPA, rising frequency, or falling watch time.
+- **Learning / inconclusive**: insufficient spend, impressions, or conversion volume.
+- **Clear loser**: enough spend and impressions with weak CTR/CVR/CPA/ROAS vs target.
+
+Do not call a creative a winner from CTR alone. Require downstream quality where
+the business model depends on purchases, qualified leads, retention, trials, or
+LTV.
+
+## Creative Board Structure
+
+When the user needs a client-ready or team-ready creative review, present a
+creative board instead of a plain list of recommendations:
+
+| Creative Cluster | Platform | Spend | CTR | CVR | CPA/ROAS | Status | Why | Next Test |
+|------------------|----------|-------|-----|-----|----------|--------|-----|-----------|
+
+Recommended board sections:
+
+1. **Top winners to scale**: what to keep, resize, translate, or adapt cross-platform.
+2. **Fatigue watchlist**: what needs refresh, new hooks, new creator, or new landing match.
+3. **Losers to pause or learn from**: what failed and which hypothesis is invalidated.
+4. **Missing tests**: formats, angles, offers, personas, or product scenes not yet tested.
+5. **Next brief queue**: 3-10 production-ready briefs with hook, angle, format, proof, CTA, and platform.
 
 ## Per-Platform Assessment
 

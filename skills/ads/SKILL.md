@@ -22,7 +22,7 @@ media platforms. Orchestrates 25 specialized sub-skills and 10 agents
 | `/ads linkedin` | LinkedIn Ads deep analysis (B2B, Lead Gen) |
 | `/ads tiktok` | TikTok Ads deep analysis (Creative, Shop, Smart+) |
 | `/ads microsoft` | Microsoft/Bing Ads deep analysis (Copilot, Import) |
-| `/ads creative` | Cross-platform creative quality audit |
+| `/ads creative` | Cross-platform creative quality audit, creative taxonomy, fatigue, and winner/loser board |
 | `/ads landing` | Landing page quality assessment for ad campaigns |
 | `/ads budget` | Budget allocation and bidding strategy review |
 | `/ads plan <business-type>` | Strategic ad plan with industry templates |
@@ -90,6 +90,33 @@ Sequential pipeline (each step is independently runnable):
 Requires `GOOGLE_API_KEY` (Gemini default) or `ADS_IMAGE_PROVIDER` + matching key.
 If API key is missing, `/ads generate` and `/ads photoshoot` display setup
 instructions and exit; they never fail silently.
+
+## Creative Intelligence Loop
+
+For growth teams and agencies, creative performance should be treated as a
+first-class operating loop, not a footnote in the campaign report.
+
+When creative-level data, ad previews, screenshots, videos, or competitor ads
+are available, use this loop:
+
+1. **Normalize creative data** with `/ads api-connectors`:
+   creative/ad id, asset id, format, launch date, spend, impressions, CTR, CVR,
+   CPA/ROAS, video metrics, landing URL, copy, hook, angle, offer, proof type,
+   CTA, product/use case, funnel stage.
+2. **Analyze performance** with `/ads creative`:
+   taxonomy, winner/loser clusters, fatigue watchlist, attention-vs-conversion
+   mismatches, missing formats, and next-test priorities.
+3. **Compare the market** with `/ads competitor`:
+   competitor inspiration library, reusable patterns, white-space map, and
+   differentiated test ideas.
+4. **Report decisions** with `/ads report`:
+   creative board, top winners, top risks, next brief queue, production owner,
+   expected learning, and review date.
+5. **Generate or brief new tests** with `/ads create` and `/ads generate` only
+   after the winning angle, audience, offer, and compliance constraints are clear.
+
+Creative recommendations must answer: keep, adapt, resize, translate, refresh,
+retire, brief, or test. Avoid vague advice such as "make better creatives."
 
 ## Industry Detection
 

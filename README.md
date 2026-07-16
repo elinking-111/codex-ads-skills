@@ -33,7 +33,7 @@ This repository is organized for installation into Codex via `~/.codex/skills` o
 
 - `ads-dna` - Brand DNA extraction for paid ads: visual identity, tone, colors, typography, and style.
 - `ads-create` - Campaign concepts, messaging pillars, ad copy direction, and creative briefs.
-- `ads-creative` - Cross-platform creative quality audit and fatigue detection.
+- `ads-creative` - Cross-platform creative quality audit, creative taxonomy, winner/loser map, fatigue detection, and next-test brief queue.
 - `ads-generate` - AI image generation workflow for paid ad creatives.
 - `ads-photoshoot` - Product photography enhancement for ad creative production.
 - `paid-ad-copy-writer` - Paid ad copywriting for affiliate and performance campaigns.
@@ -44,11 +44,21 @@ This repository is organized for installation into Codex via `~/.codex/skills` o
 ### Tracking, Data, Compliance, and Commerce
 
 - `ads-tracking` - Tracking, attribution, pixel, server-side, UTM, offline conversion, and Consent Mode QA.
-- `ads-api-connectors` - Ads API connector planning, debugging, OAuth, sync, pagination, backfill, and dashboards.
+- `ads-api-connectors` - Ads API connector planning, creative-level schema, debugging, OAuth, sync, pagination, backfill, and dashboards.
 - `ads-policy-compliance` - Paid ads policy, claims, regulated category, landing page, and pre-launch compliance review.
 - `ads-feed-shopping` - Shopping feed, product catalog, Merchant Center, PMax feed, and dynamic product ad diagnostics.
 - `ads-landing` - Landing page message match, mobile UX, speed, trust, forms, and conversion potential review.
-- `ads-competitor` - Competitor ad intelligence across major paid channels.
+- `ads-competitor` - Competitor ad intelligence, inspiration libraries, reusable creative patterns, and white-space maps across major paid channels.
+
+## Creative Intelligence Loop
+
+The pack now treats creative performance as a first-class operating loop:
+
+1. Normalize creative-level data with `ads-api-connectors`.
+2. Analyze winner/loser clusters, fatigue, hooks, angles, offers, proof types, and CTAs with `ads-creative`.
+3. Turn competitor ads into an inspiration library with `ads-competitor`.
+4. Publish a client-ready creative board and next-test queue with `ads-report`.
+5. Generate or brief new tests only after the winning angle, audience, offer, and compliance constraints are clear.
 
 ### Agency Delivery, App UA, and Local Services
 

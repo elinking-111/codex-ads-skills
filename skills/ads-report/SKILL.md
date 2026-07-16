@@ -19,7 +19,12 @@ Create decision-ready paid advertising reports. Treat this as a reporting and sy
    - Purchase value is not mixed with registration or checkout events.
    - Platform totals reconcile with row-level tables within a reasonable tolerance.
 5. Build the narrative: what changed, why it likely changed, whether the change matters, and what to do next.
-6. Output a client-ready report and a separate operator action list when useful.
+6. If creative/ad-level data is available, build a creative intelligence section:
+   - winning and losing creative clusters.
+   - fatigue watchlist.
+   - top hooks, angles, offers, formats, products/use cases, CTAs, proof types.
+   - next creative tests and production briefs.
+7. Output a client-ready report and a separate operator action list when useful.
 
 ## Report Structure
 
@@ -36,10 +41,54 @@ Use this order unless the user asks for another format:
    - Budget allocation, CPA/CAC, ROAS, LTV:CAC, MER, wasted spend, scaling readiness.
 5. Creative and Audience Notes
    - Creative fatigue, winning angles, audience/geo/device patterns.
-6. Tracking and Data Quality
+6. Creative Intelligence Board when creative-level data exists
+   - Winner/loser clusters, fatigue, missing formats/angles, next brief queue.
+7. Tracking and Data Quality
    - Attribution caveats, missing values, event issues, offline lag.
-7. Action Plan
+8. Action Plan
    - Owner, priority, expected impact, evidence, next review date.
+
+## Creative Intelligence Reporting
+
+Use this section for weekly/monthly reports when ad-level, creative-level, or
+asset-level data exists. The goal is to explain creative performance in a way a
+media buyer, creative strategist, designer, and client can all act on.
+
+### Creative Board
+
+```markdown
+### Creative Intelligence Board
+| Cluster | Platform | Spend | CTR | CVR | CPA/ROAS | Status | Evidence | Next Action |
+|---------|----------|-------|-----|-----|----------|--------|----------|-------------|
+```
+
+Statuses:
+
+- `scale`: strong efficiency and enough volume.
+- `adapt`: strong on one platform/format and worth translating to another.
+- `refresh`: formerly strong but showing fatigue.
+- `diagnose`: high attention but weak conversion, or strong conversion with low reach.
+- `pause`: enough spend with weak results.
+- `inconclusive`: not enough volume to judge.
+
+### Creative Narrative Rules
+
+- Separate creative fact from creative inference.
+- Do not call an asset bad only because it has low spend; check delivery limits and learning status.
+- Do not call a hook winning from CTR alone; verify CVR, CPA/ROAS, lead quality, or retention when available.
+- If Google/Meta/TikTok/LinkedIn use different attribution windows, avoid cross-platform winner claims unless the caveat is explicit.
+- When performance shifts after a landing page, offer, pricing, or tracking change, flag that the creative may not be the root cause.
+- For client-facing reports, turn raw patterns into production decisions: keep, resize, translate, refresh, retire, brief, or test.
+
+### Scheduled Recap Format
+
+For recurring creative updates, keep the recap short:
+
+1. **Creative status**: scaling, stable, fatigued, inconclusive, or data-not-trustworthy.
+2. **Top 3 winners**: why they worked and how to adapt them.
+3. **Top 3 risks**: fatigue, weak conversion, policy risk, low volume, or tracking caveat.
+4. **Next 5 tests**: hook, angle, format, proof, CTA, audience/funnel stage, and expected learning.
+5. **Production queue**: owner, asset type, priority, due date, source evidence.
 
 ## Interpretation Rules
 
@@ -65,6 +114,9 @@ For a full report, include:
 
 ### Findings
 | Finding | Evidence | Impact | Recommendation |
+
+### Creative Intelligence Board
+| Cluster | Platform | Spend | CTR | CVR | CPA/ROAS | Status | Next Action |
 
 ### Action Plan
 | Priority | Action | Owner | Due | Evidence |

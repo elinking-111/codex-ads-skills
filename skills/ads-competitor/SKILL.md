@@ -16,7 +16,8 @@ user-invokable: false
 4. Analyze ad copy, creative, and messaging themes
 5. Estimate competitor spend and keyword strategy
 6. Identify gaps and opportunities
-7. Generate competitive intelligence report
+7. Build a competitor inspiration library when creative examples are available
+8. Generate competitive intelligence report
 
 ## Data Sources
 
@@ -115,6 +116,35 @@ For each competitor, document:
 - **Creative volume**: how many active ads (indicator of testing velocity)
 - **Refresh frequency**: how often new creatives appear
 
+### 2B. Inspiration Library
+
+When the user provides competitor ads, screenshots, URLs, videos, or library
+exports, create a reusable inspiration library. This is not a copy deck; it is a
+pattern library for generating differentiated tests.
+
+| Field | Description |
+|-------|-------------|
+| Competitor | Brand / advertiser |
+| Platform | Google, Meta, TikTok, LinkedIn, Microsoft, Apple, YouTube |
+| Format | Static, video, carousel, document, UGC, founder, product demo, comparison |
+| Hook | First-line promise, first-frame idea, or opening question |
+| Angle | Price, speed, trust, novelty, ROI, risk reduction, ease, status, quality |
+| Offer | Trial, discount, demo, consultation, bundle, install, webinar, lead magnet |
+| Proof | Review, case study, rating, benchmark, credential, demo, guarantee |
+| Visual Pattern | Native UGC, annotated UI, talking head, lifestyle, studio, meme, editorial |
+| CTA | Normalized call to action |
+| Funnel Stage | Prospecting, retargeting, competitor conquest, brand defense, retention |
+| Reusable Pattern | Abstract pattern worth testing |
+| Differentiation Note | How to adapt without copying |
+
+### Pattern Extraction Rules
+
+- Extract reusable strategy, not protected copy or visual identity.
+- Separate direct observation from inference.
+- Mark whether the pattern is common in the category or distinctive to one competitor.
+- Identify white space: hooks, offers, proof types, personas, formats, and product scenes competitors are not using.
+- Turn patterns into testable briefs: hook, angle, format, proof, CTA, audience, platform, and success metric.
+
 ### 3. Messaging Themes
 Categorize competitor messaging into themes:
 | Theme | Competitor A | Competitor B | Your Brand |
@@ -162,6 +192,8 @@ Categorize competitor messaging into themes:
 - What ad formats are competitors not using? (video, UGC, Spark Ads)
 - What creative styles are missing from the competitive landscape?
 - What platform-specific features are competitors not leveraging?
+- Which hooks, proof types, offers, CTAs, or funnel stages are overused and likely commoditized?
+- Which competitor patterns can be adapted into a differentiated test without copying their copy or visuals?
 
 ## Competitive Response Strategy
 
@@ -193,5 +225,10 @@ Categorize competitor messaging into themes:
   - Messaging opportunities
   - Audience segments to target
   - Creative format opportunities
+- `COMPETITOR-INSPIRATION-LIBRARY.md`: Pattern library of competitor creative examples
+  - Hook/angle/offer/proof taxonomy
+  - Visual pattern inventory
+  - Reusable but differentiated test ideas
+  - White-space map by platform and funnel stage
 - Strategic recommendations for competitive positioning
 - Priority actions to gain competitive advantage
