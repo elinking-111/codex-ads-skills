@@ -46,7 +46,7 @@ curl -s -X POST "https://oauth2.googleapis.com/token" \
 Google Ads API uses GAQL (Google Ads Query Language) via REST.
 
 ```
-POST https://googleads.googleapis.com/v17/customers/{CUSTOMER_ID}/googleAds:searchStream
+POST https://googleads.googleapis.com/v26/customers/{CUSTOMER_ID}/googleAds:searchStream
 ```
 
 Headers:
@@ -65,7 +65,7 @@ Overview of all campaigns with key metrics.
 
 ```bash
 curl -s -X POST \
-  "https://googleads.googleapis.com/v17/customers/${GOOGLE_ADS_CUSTOMER_ID}:searchStream" \
+  "https://googleads.googleapis.com/v26/customers/${GOOGLE_ADS_CUSTOMER_ID}/googleAds:searchStream" \
   -H "Authorization: Bearer ${GADS_ACCESS_TOKEN}" \
   -H "developer-token: ${GOOGLE_ADS_DEVELOPER_TOKEN}" \
   -H "Content-Type: application/json" \
@@ -105,7 +105,7 @@ See how individual keywords perform.
 
 ```bash
 curl -s -X POST \
-  "https://googleads.googleapis.com/v17/customers/${GOOGLE_ADS_CUSTOMER_ID}:searchStream" \
+  "https://googleads.googleapis.com/v26/customers/${GOOGLE_ADS_CUSTOMER_ID}/googleAds:searchStream" \
   -H "Authorization: Bearer ${GADS_ACCESS_TOKEN}" \
   -H "developer-token: ${GOOGLE_ADS_DEVELOPER_TOKEN}" \
   -H "Content-Type: application/json" \
@@ -118,7 +118,7 @@ curl -s -X POST \
 
 ```bash
 curl -s -X POST \
-  "https://googleads.googleapis.com/v17/customers/${GOOGLE_ADS_CUSTOMER_ID}:searchStream" \
+  "https://googleads.googleapis.com/v26/customers/${GOOGLE_ADS_CUSTOMER_ID}/googleAds:searchStream" \
   -H "Authorization: Bearer ${GADS_ACCESS_TOKEN}" \
   -H "developer-token: ${GOOGLE_ADS_DEVELOPER_TOKEN}" \
   -H "Content-Type: application/json" \
@@ -139,7 +139,7 @@ Quality Score Components:
 
 ```bash
 curl -s -X POST \
-  "https://googleads.googleapis.com/v17/customers/${GOOGLE_ADS_CUSTOMER_ID}:searchStream" \
+  "https://googleads.googleapis.com/v26/customers/${GOOGLE_ADS_CUSTOMER_ID}/googleAds:searchStream" \
   -H "Authorization: Bearer ${GADS_ACCESS_TOKEN}" \
   -H "developer-token: ${GOOGLE_ADS_DEVELOPER_TOKEN}" \
   -H "Content-Type: application/json" \
@@ -156,7 +156,7 @@ See what users actually searched for (vs. your keywords).
 
 ```bash
 curl -s -X POST \
-  "https://googleads.googleapis.com/v17/customers/${GOOGLE_ADS_CUSTOMER_ID}:searchStream" \
+  "https://googleads.googleapis.com/v26/customers/${GOOGLE_ADS_CUSTOMER_ID}/googleAds:searchStream" \
   -H "Authorization: Bearer ${GADS_ACCESS_TOKEN}" \
   -H "developer-token: ${GOOGLE_ADS_DEVELOPER_TOKEN}" \
   -H "Content-Type: application/json" \
@@ -176,7 +176,7 @@ Use this to:
 
 ```bash
 curl -s -X POST \
-  "https://googleads.googleapis.com/v17/customers/${GOOGLE_ADS_CUSTOMER_ID}:searchStream" \
+  "https://googleads.googleapis.com/v26/customers/${GOOGLE_ADS_CUSTOMER_ID}/googleAds:searchStream" \
   -H "Authorization: Bearer ${GADS_ACCESS_TOKEN}" \
   -H "developer-token: ${GOOGLE_ADS_DEVELOPER_TOKEN}" \
   -H "Content-Type: application/json" \
@@ -210,7 +210,7 @@ for batch in data:
 
 ```bash
 curl -s -X POST \
-  "https://googleads.googleapis.com/v17/customers/${GOOGLE_ADS_CUSTOMER_ID}:searchStream" \
+  "https://googleads.googleapis.com/v26/customers/${GOOGLE_ADS_CUSTOMER_ID}/googleAds:searchStream" \
   -H "Authorization: Bearer ${GADS_ACCESS_TOKEN}" \
   -H "developer-token: ${GOOGLE_ADS_DEVELOPER_TOKEN}" \
   -H "Content-Type: application/json" \
